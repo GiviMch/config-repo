@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: client-app
+
+example:
+  message: "Привет из Config Server (по умолчанию)!"
+
+server:
+  port: 8080

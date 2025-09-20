@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: client-app
+  profiles: prod
+
+example:
+  message: "Привет из Config Server (PROD профиль)!"
+
+server:
+  port: 8082

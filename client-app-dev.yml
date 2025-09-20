@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: client-app
+  profiles: dev
+
+example:
+  message: "Привет из Config Server (DEV профиль)!"
+
+server:
+  port: 8081
